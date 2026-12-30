@@ -68,6 +68,19 @@ Cần Visual Studio 2022 (C++), CMake và Qt 6.8.3.
 ## Giấy phép
 GPLv3+, xem file [LICENSE](LICENSE). Bản quyền phần gốc thuộc các tác giả Flameshot.
 
+## ☕ Ủng hộ dự án
+
+Nếu Flameshot Việt Nam giúp ích cho bạn:
+
+- ⭐ **Tặng sao** cho [repo này](https://github.com/hdkp81/flameshot-vietnam) để nhiều người biết đến.
+- ☕ **Mời mình một cốc cà phê:**
+  - Ngân hàng: [BIDV]
+  - Số tài khoản: [3980510270]
+  - Chủ tài khoản: [BUI THANH DINH]
+<img src="docs/qr-ungho.png" alt="Mã QR ủng hộ" width="220">
+
+Ủng hộ là tự nguyện, phần mềm vẫn miễn phí. Khoản ủng hộ dành cho công Việt hóa và đóng gói của hdkp81. Hãy ủng hộ cả [dự án Flameshot gốc](https://github.com/flameshot-org/flameshot) nhé.
+
 ---
 
 ## Preview

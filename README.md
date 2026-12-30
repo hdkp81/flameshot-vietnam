@@ -56,6 +56,7 @@ Bản Việt hóa, chỉnh sửa bởi **hdkp81**, dựa trên [Flameshot](https
 - Mặc định hiển thị tiếng Việt
 - Đổi màu giao diện mặc định sang xanh da trời
 - Thêm thông tin bản chỉnh sửa vào cửa sổ Giới thiệu
+- Đổi logo
 
 ## Build trên Windows
 Cần Visual Studio 2022 (C++), CMake và Qt 6.8.3.

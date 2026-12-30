@@ -20,6 +20,7 @@
 #include "utils/filenamehandler.h"
 #include "utils/pathinfo.h"
 #include "utils/valuehandler.h"
+#include <QLocale>//30.12.2026
 
 #if !(defined(Q_OS_MACOS) || defined(Q_OS_WIN))
 #include "core/flameshotdbusadapter.h"
@@ -216,7 +217,7 @@ void reinitializeAsQApplication(int& argc,
 
 int main(int argc, char* argv[])
 {
-
+    QLocale::setDefault(QLocale(QLocale::Vietnamese, QLocale::Vietnam));//30.12.2026
     QTranslator translator, qtTranslator;
 
     // Required for saving button list QList<CaptureTool::Type>

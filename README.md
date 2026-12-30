@@ -47,7 +47,27 @@
   </p>
 </div>
 
+# Flameshot Việt Nam
 
+Bản Việt hóa, chỉnh sửa bởi **hdkp81**, dựa trên [Flameshot](https://github.com/flameshot-org/flameshot).
+Đây không phải bản phát hành chính thức của dự án Flameshot.
+
+## Thay đổi (30/12/2026)
+- Mặc định hiển thị tiếng Việt
+- Đổi màu giao diện mặc định sang xanh da trời
+- Thêm thông tin bản chỉnh sửa vào cửa sổ Giới thiệu
+
+## Build trên Windows
+Cần Visual Studio 2022 (C++), CMake và Qt 6.8.3.
+
+    cmake -S . -B build -G "Visual Studio 17 2022" -A x64 "-DCMAKE_PREFIX_PATH=C:\Qt\6.8.3\msvc2022_64"
+    cmake --build build --config Release
+    cmake --install build --config Release --prefix C:\FlameshotVN2
+
+## Giấy phép
+GPLv3+, xem file [LICENSE](LICENSE). Bản quyền phần gốc thuộc các tác giả Flameshot.
+
+---
 
 ## Preview
 
